@@ -1,0 +1,107 @@
+# added by GitHub Manager
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+.idea/
+.vs/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+/Customer App Code/Customer App Code/changed-files-V3.2.3/build/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/.dart_tool/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/.flutter-plugins
+/Customer App Code/Customer App Code/changed-files-V3.2.3/.flutter-plugins-dependencies
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/build/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/.gradle/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/local.properties
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/*.apk
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/*.aab
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/app/build/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/app/.gradle/
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/app/local.properties
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/app/*.apk
+/Customer App Code/Customer App Code/changed-files-V3.2.3/android/app/*.aab
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/build/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/.dart_tool/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/.flutter-plugins
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/.flutter-plugins-dependencies
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/build/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/.gradle/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/local.properties
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/*.apk
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/*.aab
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/app/build/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/app/.gradle/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/app/local.properties
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/app/*.apk
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/android/app/*.aab
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/ios/Flutter/ephemeral/.venv/
+/Customer App Code/Customer App Code/eShop-Multi-Customer-App/ios/Flutter/ephemeral/venv/
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/build/
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/.dart_tool/
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/.flutter-plugins
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/.flutter-plugins-dependencies
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/ios/Flutter/ephemeral/.venv/
+/DeliveryBoy App Code/DeliveryBoy App Code/changed-files-V3.2.3/ios/Flutter/ephemeral/venv/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/build/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/.dart_tool/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/.flutter-plugins
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/.flutter-plugins-dependencies
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/build/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/.gradle/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/local.properties
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/*.apk
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/*.aab
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/app/build/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/app/.gradle/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/app/local.properties
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/app/*.apk
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/android/app/*.aab
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/ios/Flutter/ephemeral/.venv/
+/DeliveryBoy App Code/DeliveryBoy App Code/eShop-Multi-DeliveryBoy-App/ios/Flutter/ephemeral/venv/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/dist/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/build/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/coverage/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/.next/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/.nuxt/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/.cache/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/.turbo/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/out/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/vendor/
+/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/eshop Multi Vendor PHP - admin v3.2.1 - Full Code/Code v3.2.1/.phpunit.result.cache
+/seller App Code/seller App Code/changed-files-V3.2.3/build/
+/seller App Code/seller App Code/changed-files-V3.2.3/.dart_tool/
+/seller App Code/seller App Code/changed-files-V3.2.3/.flutter-plugins
+/seller App Code/seller App Code/changed-files-V3.2.3/.flutter-plugins-dependencies
+/seller App Code/seller App Code/changed-files-V3.2.3/android/app/build/
+/seller App Code/seller App Code/changed-files-V3.2.3/android/app/.gradle/
+/seller App Code/seller App Code/changed-files-V3.2.3/android/app/local.properties
+/seller App Code/seller App Code/changed-files-V3.2.3/android/app/*.apk
+/seller App Code/seller App Code/changed-files-V3.2.3/android/app/*.aab
+/seller App Code/seller App Code/eShop-Multi-Seller-App/build/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/.dart_tool/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/.flutter-plugins
+/seller App Code/seller App Code/eShop-Multi-Seller-App/.flutter-plugins-dependencies
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/build/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/.gradle/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/local.properties
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/*.apk
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/*.aab
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/app/build/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/app/.gradle/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/app/local.properties
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/app/*.apk
+/seller App Code/seller App Code/eShop-Multi-Seller-App/android/app/*.aab
+/seller App Code/seller App Code/eShop-Multi-Seller-App/ios/Flutter/ephemeral/.venv/
+/seller App Code/seller App Code/eShop-Multi-Seller-App/ios/Flutter/ephemeral/venv/
